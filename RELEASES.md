@@ -1,5 +1,6 @@
 # Releases
 # 2026-11
+- 2026-11-29 [planes-readsb-staging-0 (2903 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.29-planes-readsb-staging-0#assets) [planes-readsb-prod-0 (3254 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.29-planes-readsb-prod-0#assets) 
 - 2026-11-28 [planes-readsb-staging-0 (3037 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.28-planes-readsb-staging-0#assets) [planes-readsb-prod-0 (3099 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.28-planes-readsb-prod-0#assets) 
 - 2026-11-27 [planes-readsb-staging-0 (290 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.27-planes-readsb-staging-0#assets) [planes-readsb-prod-0 (2843 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.27-planes-readsb-prod-0#assets) 
 - 2026-11-26 [planes-readsb-prod-0 (2661 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.26-planes-readsb-prod-0#assets) [planes-readsb-mlatonly-0 (846 MiB)](https://github.com/adsblol/globe_history_2026/releases/tag/v2026.11.26-planes-readsb-mlatonly-0#assets) 
