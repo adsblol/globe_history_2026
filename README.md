@@ -25,6 +25,13 @@ mkdir 2025.05.18
 cat v2025.05.18-planes-readsb-prod-0.tar.aa v2025.05.18-planes-readsb-prod-0.tar.ab | tar -xf - -C 2025.05.18
 ```
 
+## Projects that build on this data
+
+- [Flyprint Sky](https://github.com/billpwchan/flyprint/tree/main/sky): a daily index of these releases. Look one airline flight up by number or route and read only its trace with a range request, without downloading the day. Code MIT, data ODbL 1.0.
+- [aircraft-flight-schedules](https://github.com/MrAirspace/aircraft-flight-schedules): flight schedules extracted from the traces, one Parquet file per quarter from 2024 on. Data ODbL 1.0.
+- [adsb.exposed](https://github.com/ClickHouse/adsb.exposed): the positions on a map you can query with SQL.
+- [Global Flight Tracking](https://tech.marksblogg.com/global-flight-tracking-adsb.html): how to turn a day into Parquet and analyse it, with code.
+
 ## Technically
 
 A dump of the /var/globe_history directory from adsb.lol planes containers.
